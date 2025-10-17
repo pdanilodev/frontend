@@ -1,0 +1,19 @@
+{
+  "name": "robotech-website",
+  "version": "1.0.0",
+  "description": "Site da equipe de robótica ROBOTECH #26914",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx http-server . -p 3000 -o",
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "build": "echo 'Build completed - static site ready'",
+    "serve": "npx http-server . -p 8080"
+  },
+  "keywords": ["robotics", "ftc", "website", "team"],
+  "author": "ROBOTECH #26914",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1",
+    "live-server": "^1.2.2"
+  }
+}
